@@ -1,0 +1,7 @@
+venv
+.venv
+
+model/checkpoints/*
+model/dataset/*
+model/logs/*
+model/tts_converted
